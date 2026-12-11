@@ -1,0 +1,16 @@
+{
+  "name": "Pipevora",
+  "short_name": "Pipevora",
+  "description": "AI water loss analytics that combines pressure, flow, billing and repair records to rank suspected loss zones, so water utilities can focus leak investigations and track what changes after repairs.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#05121c",
+  "theme_color": "#05121c",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
