@@ -1,31 +1,34 @@
-/* Generated from src/config/business.ts — edit the theme there. */
+/* Brand tokens for Pipevora. Deep water blue and aqua: calm, clean and easy to read in the field.
+   Generated from the theme in src/config/business.ts. */
 @theme {
-  --font-display: "Outfit", ui-sans-serif, system-ui, -apple-system, sans-serif;
-  --font-sans: "Outfit", ui-sans-serif, system-ui, -apple-system, sans-serif;
-  --font-mono: "Space Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --font-display: "DM Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
 
-  --color-canvas: #05121c;
-  --color-surface: #0a1c2a;
-  --color-raised: #112838;
-  --color-ink: #e6f4fb;
-  --color-soft: #9fb9c8;
-  --color-faint: #678595;
-  --color-line: #cde6f2;
-  --color-accent: #22c3e6;
-  --color-accent2: #5a7dff;
-  --color-accent3: #7ef0c8;
-  --color-on-accent: #021219;
-  --color-good: #3fd69a;
-  --color-warn: #f5b942;
-  --color-bad: #ff6b7a;
+  --color-canvas: #f2f5f4;
+  --color-surface: #fafbfb;
+  --color-raised: #e2e6e6;
+  --color-ink: #081c25;
+  --color-soft: #4a595f;
+  --color-faint: #899397;
+  --color-line: #081c25;
+  --color-accent: #0b4f6c;
+  --color-accent2: #7dd3c0;
+  --color-accent3: #cae9e2;
+  --color-mint: #d4dfe2;
+  --color-deep: #08394e;
+  --color-on-accent: #f2f5f4;
+  --color-good: #2f7d5b;
+  --color-warn: #c98a1e;
+  --color-bad: #c2412d;
 
-  --radius-card: 26px;
-  --radius-ctl: 14px;
+  --radius-card: 22px;
+  --radius-ctl: 12px;
   --radius-btn: 999px;
 }
 
 :root {
-  color-scheme: dark;
-  --display-weight: 600;
+  color-scheme: light;
+  --display-weight: 650;
   --display-tracking: -0.035em;
 }

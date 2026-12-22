@@ -1,4 +1,4 @@
-# Pipevora — proposed AWS architecture
+# Pipevora: proposed AWS architecture
 
 Pipevora is designed on AWS so scattered operational records are joined in one place, models run as new readings arrive, and each utility's network data stays private.
 
@@ -59,16 +59,16 @@ Drafts plain-language NRW progress summaries for managers and funders from confi
 
 ## Principles
 
-- **Start with what exists** — No new sensors are needed for a pilot.
-- **Confidence is visible** — Data gaps reduce confidence, and the map shows it.
-- **Outcomes close the loop** — Every repair result improves the next ranking.
+- **Start with what exists**. No new sensors are needed for a pilot.
+- **Confidence is visible**. Data gaps reduce confidence, and the map shows it.
+- **Outcomes close the loop**. Every repair result improves the next ranking.
 
 ## Safeguards
 
-- **Engineers decide** — Pipevora ranks zones. Engineers decide where crews go and what is repaired.
-- **Honest confidence** — Rankings show where sparse data makes them less certain.
-- **Customers not accused** — Billing anomalies are leads for review, not evidence of illegal connections.
-- **Critical data protected** — Network data is encrypted, access-controlled and isolated per utility.
+- **Engineers decide**. Pipevora ranks zones. Engineers decide where crews go and what is repaired.
+- **Honest confidence**. Rankings show where sparse data makes them less certain.
+- **Customers not accused**. Billing anomalies are leads for review, not evidence of illegal connections.
+- **Critical data protected**. Network data is encrypted, access-controlled and isolated per utility.
 
 ## MVP scope
 
