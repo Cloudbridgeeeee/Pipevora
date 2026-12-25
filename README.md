@@ -10,7 +10,7 @@ Marketing website and interactive product demonstration for Pipevora.
 - Founder: Tamuno Briggs (Founder & CEO)
 - Co-founder: Musa Shehu (Co-founder & CTO)
 - Co-founder: Yetunde Olaniran (Co-founder, Programmes)
-- Contact: tamuno@pipevora.site
+- Contact: tamuno@pipevora.online
 - Business model: Annual service-zone licences
 
 ## Stack
