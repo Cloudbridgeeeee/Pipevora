@@ -5,6 +5,8 @@ export const business: Business = {
   name: 'Pipevora',
   domain: 'pipevora.online',
   email: 'tamuno@pipevora.online',
+  address: '14 Adeola Odeku Street, Victoria Island, Lagos',
+  phone: { display: '0703 387 2545', tel: '+2347033872545' },
   tagline: 'Find water losses. Focus repair crews.',
   industries: ['AI', 'WaterTech', 'Infrastructure Analytics'],
   description:
